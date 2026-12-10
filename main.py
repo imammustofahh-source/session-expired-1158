@@ -29,3 +29,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Revision: receipt-style timing kept; the last word does the damage.
